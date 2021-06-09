@@ -6,4 +6,4 @@
 
 ## 활동 기록 & 데일리 회고
 
-- [1주차](https://github.com/kyu-kim-kr/issue-tracker/wiki/%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+- [1주차](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
