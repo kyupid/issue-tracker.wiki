@@ -1,3 +1,7 @@
+## FE
+ - [FE_ Story&Task](https://github.com/kyu-kim-kr/issue-tracker/wiki/FE_-Story&Task)
+ - [FE_components](https://github.com/kyu-kim-kr/issue-tracker/wiki/FE_components)
+
 ## 회의록
 
 - 1주차
