@@ -2,7 +2,7 @@
  - [FE_ Story&Task](https://github.com/kyu-kim-kr/issue-tracker/wiki/FE_-Story&Task)
  - [FE_components](https://github.com/kyu-kim-kr/issue-tracker/wiki/FE_components)
 
-## 회의록
+## 활동 기록 & 데일리 회고
 
 - 1주차
   * [6월 7일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#0607-%ED%9A%8C%EA%B3%A0-%EC%9B%94)
@@ -10,6 +10,6 @@
   * [6월 9일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#0609-%ED%9A%8C%EA%B3%A0-%EC%88%98)
   * [6월 10일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#0610-%ED%9A%8C%EA%B3%A0-%EB%AA%A9)
 
-## 활동 기록 & 데일리 회고
+## 회의록
 
 - [1주차](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
