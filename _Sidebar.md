@@ -13,7 +13,8 @@
 - 2주차
   * [6월14일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#6%EC%9B%94-14%EC%9D%BC-%EC%9B%94)
   * [6월15일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#6%EC%9B%94-16%EC%9D%BC-%ED%99%94)
-
+- 3주차
+  * [6월21일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#0621%ED%9A%8C%EA%B3%A0)
 ## 회의록
 
 - [1주차](https://github.com/kyu-kim-kr/issue-tracker/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
