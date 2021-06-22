@@ -16,9 +16,10 @@
 - 3주차
   * [6월21일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#0621%ED%9A%8C%EA%B3%A0)
   * [6월22일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#0622-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
-## 회의록
   * [6월23일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#0623-%EC%88%98%EC%9A%94%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
   * [6월24일](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#0624-%EB%AA%A9%EC%9A%94%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
   * [프로젝트 마지막 날 회고](https://github.com/kyu-kim-kr/issue-tracker/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D-&-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#0625-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%A7%88%EC%A7%80%EB%A7%89-%EB%82%A0-%ED%9A%8C%EA%B3%A0)
+
+## 회의록
 
 - [1주차](https://github.com/kyu-kim-kr/issue-tracker/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
